@@ -1,0 +1,1 @@
+I have little to say at this point because clothing has gone from incredibly valuable to unbelievably attainable. We'll see what comes.
