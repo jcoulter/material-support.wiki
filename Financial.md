@@ -1,6 +1,6 @@
 [Stages of Financial Independence](https://affordanything.com/stages-financial-independence-joshua-sheats/) Joshua Sheats
 
-Stage 0 – Total Financial Dependence.
+[[Stage 0]] – Total Financial Dependence.
 
 Stage 1 – Financial Solvency. You can support yourself, without help or handouts from others, and you’re current on your bills.
 
